@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livraria Online - Seu Portal para o Mundo dos Livros</title>
+    <link rel="stylesheet" href="E-commercecss.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-book"></i>
+                <span>Livraria Online</span>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar livros, autores...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="header-actions">
+                <a href="#"><i class="fas fa-user"></i> Minha Conta</a>
+                <a href="#" id="cart-toggle">
+                    <i class="fas fa-shopping-cart"></i> Carrinho
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navegação -->
+    <nav>
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Ficção</a></li>
+                <li><a href="#">Não-Ficção</a></li>
+                <li><a href="#">Romance</a></li>
+                <li><a href="#">Fantasia</a></li>
+                <li><a href="#">Biografias</a></li>
+                <li><a href="#">Infantil</a></li>
+                <li><a href="#">Ofertas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Banner -->
+    <section class="banner">
+        <div class="container">
+            <h1>Descubra Novos Mundos Através da Leitura</h1>
+            <p>Mais de 50.000 títulos disponíveis com entrega rápida e segura</p>
+            <a href="#" class="btn">Explorar Catálogo</a>
+        </div>
+    </section>
+
+    <!-- Conteúdo Principal -->
+    <main class="container">
+        <!-- Livros em Destaque -->
+        <section>
+            <h2 class="section-title">Livros em Destaque</h2>
+            <div class="products-grid">
+                <!-- Produto 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://m.media-amazon.com/images/I/81gepf1eMqL._AC_UF1000,1000_QL80_.jpg" alt="Capa do Livro">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">O Nome do Vento</h3>
+                        <p class="product-author">Patrick Rothfuss</p>
+                        <p class="product-price">kz 49,90</p>
+                        <button class="add-to-cart" data-id="1" data-title="O Nome do Vento" data-author="Patrick Rothfuss" data-price="49.90">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://m.media-amazon.com/images/I/91HHqVTAJQL._AC_UF1000,1000_QL80_.jpg" alt="Capa do Livro">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">1984</h3>
+                        <p class="product-author">George Orwell</p>
+                        <p class="product-price">kz 34,90</p>
+                        <button class="add-to-cart" data-id="2" data-title="1984" data-author="George Orwell" data-price="34.90">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://m.media-amazon.com/images/I/81dggfD5JeL._AC_UF1000,1000_QL80_.jpg" alt="Capa do Livro">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">O Hobbit</h3>
+                        <p class="product-author">J.R.R. Tolkien</p>
+                        <p class="product-price">kz 42,50</p>
+                        <button class="add-to-cart" data-id="3" data-title="O Hobbit" data-author="J.R.R. Tolkien" data-price="42.50">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://m.media-amazon.com/images/I/81M+8-eo5iL._AC_UF1000,1000_QL80_.jpg" alt="Capa do Livro">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Orgulho e Preconceito</h3>
+                        <p class="product-author">Jane Austen</p>
+                        <p class="product-price">kz 29,90</p>
+                        <button class="add-to-cart" data-id="4" data-title="Orgulho e Preconceito" data-author="Jane Austen" data-price="29.90">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lançamentos -->
+        <section>
+            <h2 class="section-title">Lançamentos</h2>
+            <div class="products-grid">
+                <!-- Produto 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://m.media-amazon.com/images/I/81tSFQVO0TL._AC_UF1000,1000_QL80_.jpg" alt="Capa do Livro">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">A Biblioteca da Meia-Noite</h3>
+                        <p class="product-author">Matt Haig</p>
+                        <p class="product-price">kz 39,900</p>
+                        <button class="add-to-cart" data-id="5" data-title="A Biblioteca da Meia-Noite" data-author="Matt Haig" data-price="39.90">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://m.media-amazon.com/images/I/81K0WUvC0JL._AC_UF1000,1000_QL80_.jpg" alt="Capa do Livro">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">O Homem de Giz</h3>
+                        <p class="product-author">C.J. Tudor</p>
+                        <p class="product-price">R$ 44,90</p>
+                        <button class="add-to-cart" data-id="6" data-title="O Homem de Giz" data-author="C.J. Tudor" data-price="44.90">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 7 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://m.media-amazon.com/images/I/81rB+WlC-6L._AC_UF1000,1000_QL80_.jpg" alt="Capa do Livro">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">A Paciente Silenciosa</h3>
+                        <p class="product-author">Alex Michaelides</p>
+                        <p class="product-price">R$ 37,50</p>
+                        <button class="add-to-cart" data-id="7" data-title="A Paciente Silenciosa" data-author="Alex Michaelides" data-price="37.500">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 8 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://m.media-amazon.com/images/I/81tSFQVO0TL._AC_UF1000,1000_QL80_.jpg" alt="Capa do Livro">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">O Mito de Sísifo</h3>
+                        <p class="product-author">Albert Camus</p>
+                        <p class="product-price">R$ 32,90</p>
+                        <button class="add-to-cart" data-id="8" data-title="O Mito de Sísifo" data-author="Albert Camus" data-price="32.90">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Carrinho de Compras -->
+    <div class="overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Seu Carrinho</h2>
+            <button class="close-cart" id="close-cart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Itens do carrinho serão adicionados aqui dinamicamente -->
+            <p class="empty-cart-message" id="empty-cart-message">Seu carrinho está vazio</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total">R$ 0,00</span>
+            </div>
+            <button class="checkout-btn">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Sobre Nós</h3>
+                    <p>Somos uma livraria online comprometida em oferecer a melhor experiência de compra de livros, com entrega rápida e preços competitivos.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Categorias</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Ficção</a></li>
+                        <li><a href="#">Não-Ficção</a></li>
+                        <li><a href="#">Romance</a></li>
+                        <li><a href="#">Fantasia</a></li>
+                        <li><a href="#">Biografias</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Ajuda</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Minha Conta</a></li>
+                        <li><a href="#">Rastrear Pedido</a></li>
+                        <li><a href="#">Política de Entrega</a></li>
+                        <li><a href="#">Política de Devolução</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contato</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> Av. Paulista, 1000 - São Paulo, SP</li>
+                        <li><i class="fas fa-phone"></i> (11) 9999-9999</li>
+                        <li><i class="fas fa-envelope"></i> contato@livrariaonline.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Livraria Online. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Funcionalidade do Carrinho
+        document.addEventListener('DOMContentLoaded', function() {
+            const cartToggle = document.getElementById('cart-toggle');
+            const closeCart = document.getElementById('close-cart');
+            const cartOverlay = document.getElementById('cart-overlay');
+            const cartSidebar = document.getElementById('cart-sidebar');
+            const cartItems = document.getElementById('cart-items');
+            const emptyCartMessage = document.getElementById('empty-cart-message');
+            const cartTotal = document.getElementById('cart-total');
+            const cartCount = document.querySelector('.cart-count');
+            const addToCartButtons = document.querySelectorAll('.add-to-cart');
+            
+            let cart = [];
+            
+            // Abrir/Fechar Carrinho
+            cartToggle.addEventListener('click', function(e) {
+                e.preventDefault();
+                cartSidebar.classList.add('active');
+                cartOverlay.classList.add('active');
+            });
+            
+            closeCart.addEventListener('click', function() {
+                cartSidebar.classList.remove('active');
+                cartOverlay.classList.remove('active');
+            });
+            
+            cartOverlay.addEventListener('click', function() {
+                cartSidebar.classList.remove('active');
+                cartOverlay.classList.remove('active');
+            });
+            
+            // Adicionar item ao carrinho
+            addToCartButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const id = this.getAttribute('data-id');
+                    const title = this.getAttribute('data-title');
+                    const author = this.getAttribute('data-author');
+                    const price = parseFloat(this.getAttribute('data-price'));
+                    
+                    // Verificar se o item já está no carrinho
+                    const existingItem = cart.find(item => item.id === id);
+                    
+                    if (existingItem) {
+                        existingItem.quantity += 1;
+                    } else {
+                        cart.push({
+                            id,
+                            title,
+                            author,
+                            price,
+                            quantity: 1
+                        });
+                    }
+                    
+                    updateCart();
+                    
+                    // Feedback visual
+                    this.textContent = 'Adicionado!';
+                    this.style.backgroundColor = '#2ecc71';
+                    
+                    setTimeout(() => {
+                        this.textContent = 'Adicionar ao Carrinho';
+                        this.style.backgroundColor = '';
+                    }, 1500);
+                });
+            });
+            
+            // Atualizar carrinho
+            function updateCart() {
+                // Limpar carrinho
+                cartItems.innerHTML = '';
+                
+                if (cart.length === 0) {
+                    emptyCartMessage.style.display = 'block';
+                } else {
+                    emptyCartMessage.style.display = 'none';
+                    
+                    let total = 0;
+                    
+                    cart.forEach(item => {
+                        const itemTotal = item.price * item.quantity;
+                        total += itemTotal;
+                        
+                        const cartItem = document.createElement('div');
+                        cartItem.className = 'cart-item';
+                        cartItem.innerHTML = `
+                            <div class="cart-item-image">
+                                <img src="https://via.placeholder.com/80x100" alt="${item.title}">
+                            </div>
+                            <div class="cart-item-details">
+                                <h4 class="cart-item-title">${item.title}</h4>
+                                <p class="cart-item-author">${item.author}</p>
+                                <p class="cart-item-price">R$ ${item.price.toFixed(2)}</p>
+                                <div class="cart-item-actions">
+                                    <button class="quantity-btn decrease" data-id="${item.id}">-</button>
+                                    <span class="quantity">${item.quantity}</span>
+                                    <button class="quantity-btn increase" data-id="${item.id}">+</button>
+                                    <button class="remove-item" data-id="${item.id}">Remover</button>
+                                </div>
+                            </div>
+                        `;
+                        
+                        cartItems.appendChild(cartItem);
+                    });
+                    
+                    // Atualizar total
+                    cartTotal.textContent = `R$ ${total.toFixed(2)}`;
+                    
+                    // Atualizar contador
+                    const itemCount = cart.reduce((sum, item) => sum + item.quantity, 0);
+                    cartCount.textContent = itemCount;
+                    
+                    // Adicionar eventos para os botões de quantidade e remoção
+                    document.querySelectorAll('.decrease').forEach(button => {
+                        button.addEventListener('click', function() {
+                            const id = this.getAttribute('data-id');
+                            const item = cart.find(item => item.id === id);
+                            
+                            if (item.quantity > 1) {
+                                item.quantity -= 1;
+                            } else {
+                                cart = cart.filter(item => item.id !== id);
+                            }
+                            
+                            updateCart();
+                        });
+                    });
+                    
+                    document.querySelectorAll('.increase').forEach(button => {
+                        button.addEventListener('click', function() {
+                            const id = this.getAttribute('data-id');
+                            const item = cart.find(item => item.id === id);
+                            item.quantity += 1;
+                            updateCart();
+                        });
+                    });
+                    
+                    document.querySelectorAll('.remove-item').forEach(button => {
+                        button.addEventListener('click', function() {
+                            const id = this.getAttribute('data-id');
+                            cart = cart.filter(item => item.id !== id);
+                            updateCart();
+                        });
+                    });
+                }
+            }
+        });
+    </script>
+</body>
+</html>
